@@ -1,0 +1,141 @@
+:root {
+    --primary-color: #3498db;
+    --primary-light: #5dade2;
+    --primary-dark: #2980b9;
+    --secondary-color: #2ecc71;
+    --secondary-light: #58d68d;
+    --secondary-dark: #27ae60;
+    --font-family: 'Segoe UI', sans-serif;
+    --font-size: 1rem;
+    --font-weight: 400;
+    --spacing-unit: 1rem;
+    --spacing-small: calc(var(--spacing-unit) * 0.5);
+    --spacing-large: calc(var(--spacing-unit) * 2);
+    --border-radius: 4px;
+    --border-width: 1px;
+    --border-color: #ddd;
+    --transition-duration: 0.3s;
+    --transition-timing: ease-in-out;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --shadow-offset: 0 2px 4px;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.parent {
+  width : 100%;
+  background-color: #111;
+  display: flex;
+  gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+  margin : 20px;
+  height : 370px;
+  width : 290px;
+  border-radius: 30px;
+  background-color : #fff;
+  padding : 20px;
+  display : flex;
+  flex-direction : column;
+  justify-content: space-between;
+
+}
+
+.card .top {
+  display : flex;
+  justify-content : space-between;
+  align-items : center;
+}
+
+.top img {
+  width : 40px; 
+  height : 40px;
+  border-radius : 50%;
+  border : 2px solid #dadada;
+  padding : 2px;
+}
+
+.top button {
+  display : flex;
+  justify-content: center;
+  align-items: center;
+  background-color:#eaeaea;
+  gap:2px;
+  border-radius : 30px;
+  padding: 10px;
+  cursor:pointer;
+}
+
+.center{
+  margin-top : 50px;
+}
+
+.center h3{
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.center h3 span {
+  font-size: 14px;
+  font-weight: 100;
+}
+
+.center h2 { 
+  font-size: 25px;
+  margin-top : 5px;
+}
+
+.center .part {
+  display: flex;
+  flex-direction:row;
+  justify-content: start;
+  gap:10px;
+}
+
+.center .senior {
+  border : 2px solid #b1b1b1;
+  padding : 6px;
+  margin-top : 8px;
+  border-radius: 30px;
+  background-color: #e4e2e2
+}
+
+.center .part-01 {
+  border : 2px solid #b1b1b1;
+  padding : 6px;
+  margin-top : 8px;
+  border-radius: 30px;
+  background-color: #e4e2e2
+}
+
+.bottom {
+  display : flex;
+  justify-content: space-between;
+  align-items : center;
+  border-top : 2px solid #b1b1b1;
+  padding-top : 15px;
+}
+
+.bottom button {
+  border-radius : 20px;
+  padding: 10px;
+  cursor:pointer;
+}
+
+.bottom button:hover {
+  background-color:#b1b1b1
+}
+
+.bottom h3{
+  font-size:18px;
+}
+
+.bottom p{
+  font-size:14px;
+  font-weight : 300;
+}
